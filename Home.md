@@ -8,6 +8,10 @@
 * Calcul des dosages
 * Gestion de cave
 
+## Technologies
+* SQLite
+* XML
+
 
 ## Interface Homme-Machine
 
