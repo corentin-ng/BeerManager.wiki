@@ -11,6 +11,7 @@
 ## Technologies
 * SQLite
 * XML
+* IHM
 
 
 ## Interface Homme-Machine
