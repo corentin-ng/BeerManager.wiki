@@ -19,7 +19,7 @@ Beer(#id, name, _beer_type_)
 
 BeerType(#id, name)
 
-Recipe(#id, )
+Recipe(#id, name)
 
 RecipeIngredient(#id, quantity, _recipe_, _ingredient_)
 
