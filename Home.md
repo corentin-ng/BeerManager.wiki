@@ -15,6 +15,11 @@
 
 ## Modèle des données
 
+Beer(#id, )
+Recipes(#id, )
+Cave(#id, _beer_id_)
+
+
 
 
 
