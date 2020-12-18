@@ -15,8 +15,12 @@
 
 ## Modèle des données
 
-Beer(#id, )
-Recipes(#id, )
+Beer(#id, name, _beer_type_)
+BeerType(#id, name)
+Recipe(#id, )
+RecipeIngredient(#id, _recipe_, _ingredient_)
+Ingredient(#id, type, _ingredient_type_)
+IngredientType(#id, name)
 Cave(#id, _beer_id_)
 
 
