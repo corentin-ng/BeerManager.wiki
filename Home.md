@@ -3,9 +3,11 @@
 
 ## Fonctionnalités prévues
 
+* Gestion de recette
+* Gestion des brassins
+* Calcul des dosages
+* Gestion de cave
+
 
 ## Interface Homme-Machine
-
-
-## 
 
